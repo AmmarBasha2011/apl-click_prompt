@@ -1,0 +1,20 @@
+{
+  "name": "click_prompt",
+  "package": "click-prompt",
+  "version": "1.0.0",
+  "title": "مكتبة click_prompt — مكتبة click_prompt للغة APL للغة APL",
+  "description": "مكتبة click_prompt للغة APL. كلمات عربية للغة APL تلف حزمة click_prompt.",
+  "entry": "click_prompt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "click-prompt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "click_prompt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-click_prompt"
+}
